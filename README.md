@@ -66,4 +66,4 @@ La persistencia fue comprobada mediante el reinicio de la API, verificando que l
 
 ## Autor
 
-Proyecto académico de desarrollo de software.
+miguel camargo 
